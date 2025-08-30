@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Checkout</h1>
+
+    <form>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Enter your full name" required>
+
+    <label for="address">Address</label>
+    <input type="text" id="address" placeholder="Enter your address" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+    <label for="payment">Payment Method</label>
+    <select id="payment" required>
+        <option value="cod">Cash on Delivery</option>
+        <option value="visa">Credit/Debit Card</option>
+    </select>
+
+    <button type="submit" onclick="alert('Done&Thank you')" class="btn">Confirm Order</button>
+    </form>
+</div>
+</body>
+</html>
